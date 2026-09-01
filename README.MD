@@ -1,5 +1,67 @@
 # Call Outcome Tracker – CS50P Week 4
 
+**🇮🇹 Italiano | [🇬🇧 English](#english)**
+
+Un programma Python per registrare e riportare l'esito delle chiamate al servizio clienti, tracciando vendite effettuate e problemi segnalati, con storage persistente tra le sessioni.
+
+Costruito come progetto personale per rafforzare gli argomenti trattati nella Week 4 del CS50P di Harvard (Librerie, API, JSON).
+
+---
+
+## Funzionalità
+
+- Registra le vendite effettuate durante ogni chiamata
+- Registra uno o più problemi per chiamata
+- I dati persistono in un file JSON locale, accessibile a fine giornata o nei giorni successivi
+- Report giornaliero con un riepilogo di tutte le chiamate registrate
+
+---
+
+## Come eseguirlo
+
+```bash
+python call_outcome_tracker.py
+```
+
+## Menu
+
+| Opzione | Azione |
+|--------|--------|
+| `1` | Registra una vendita |
+| `2` | Inserisci uno o più problemi (digita `Exit` per tornare al menu principale) |
+| `3` | Visualizza il report giornaliero |
+| `4` | Esci |
+
+---
+
+## Tecnologie
+
+- Python
+- JSON (per lo storage locale persistente)
+
+---
+
+## Cosa ho imparato
+
+- Leggere e scrivere file JSON con il modulo `json`
+- Progettare un menu CLI interattivo
+- Strutturare i dati per il reporting giornaliero su più sessioni
+
+---
+
+*Parte del mio percorso di apprendimento CS50P – [@boccassini_ai](https://x.com/boccassini_ai)*
+
+<br><br>
+
+---
+---
+
+<a name="english"></a>
+
+# Call Outcome Tracker – CS50P Week 4
+
+**[🇮🇹 Italiano](#call-outcome-tracker--cs50p-week-4) | 🇬🇧 English**
+
 A Python program to record and report the outcome of customer service calls, tracking sales made and issues reported, with persistent storage across sessions.
 
 Built as a personal project to reinforce the topics covered in Week 4 of Harvard's CS50P (Libraries, APIs, JSON).
