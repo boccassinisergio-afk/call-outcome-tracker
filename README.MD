@@ -1,4 +1,4 @@
-# Call Outcome Tracker – CS50P Week 4
+# Call Outcome Tracker - CS50P Week 4
 
 **🇮🇹 Italiano | [🇬🇧 English](#english)**
 
@@ -58,7 +58,7 @@ python call_outcome_tracker.py
 
 <a name="english"></a>
 
-# Call Outcome Tracker – CS50P Week 4
+# Call Outcome Tracker - CS50P Week 4
 
 **[🇮🇹 Italiano](#call-outcome-tracker--cs50p-week-4) | 🇬🇧 English**
 
